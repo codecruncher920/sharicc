@@ -1,2 +1,1 @@
 # sharicc ##
-lki
