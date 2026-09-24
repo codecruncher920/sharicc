@@ -18,4 +18,4 @@ Website
 └── Dashboard
     ├── Profile
     ├── Settings
-    └── Logout
+    └── Log
